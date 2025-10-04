@@ -1,0 +1,83 @@
+============================================================
+SISTEMA DE GESTIÓN MÉDICA - DATOS
+============================================================
+
+>>> MÉDICOS REGISTRADOS (3)
+------------------------------------------------------------
+ID: 12345678
+Nombre: Carlos Mendoza (Cardiología)
+Email: carlos.mendoza@hospital.com
+Teléfono: 3001234567
+Especialidad: Cardiología
+Registro Médico: RM-001
+Estado: Activo
+
+ID: 87654321
+Nombre: María González (Pediatría)
+Email: maria.gonzalez@hospital.com
+Teléfono: 3009876543
+Especialidad: Pediatría
+Registro Médico: RM-002
+Estado: Activo
+
+ID: 123
+Nombre: Karen Monda (Cardiología)
+Email: KarenM@hospital.com
+Teléfono: 12345
+Especialidad: Cardiología
+Registro Médico: RM-123
+Estado: Activo
+
+>>> PACIENTES REGISTRADOS (3)
+------------------------------------------------------------
+ID: 11111111
+Nombre: Juan Pérez
+Edad: 45 años
+Email: juan.perez@email.com
+Teléfono: 3001111111
+Tipo Sangre: O+
+Contacto Emergencia: 3007777777
+Estado: Activo
+Inasistencias: 1
+Historial de notas:
+  - Inasistencia registrada. Total: 1
+  - Nota médica: toma agua
+
+ID: 22222222
+Nombre: Ana López
+Edad: 8 años
+Email: ana.lopez@email.com
+Teléfono: 3002222222
+Tipo Sangre: A+
+Contacto Emergencia: 3008888888
+Estado: Activo
+Inasistencias: 0
+Historial de notas:
+  - Inasistencia registrada. Total: 3 - PACIENTE BLOQUEADO POR 3 INASISTENCIAS
+  - Paciente desbloqueado - Inasistencias reseteadas a 0
+  - Inasistencia registrada. Total: 1
+  - Inasistencia registrada. Total: 2
+  - Inasistencia registrada. Total: 3 - PACIENTE BLOQUEADO POR 3 INASISTENCIAS
+  - Paciente desbloqueado - Inasistencias reseteadas a 0
+
+ID: 567
+Nombre: carlitos bb
+Edad: 35 años
+Email: carlitosbb@gamil.com
+Teléfono: 12345
+Tipo Sangre: ñ
+Contacto Emergencia: 98765
+Estado: Activo
+Inasistencias: 0
+
+>>> CITAS PROGRAMADAS (3)
+------------------------------------------------------------
+Cita C1 - 25/10/2024 07:00 | Paciente: 11111111 | Médico: 12345678 | Especialidad: Cardiología | Estado: Programada
+
+Cita C2 - 25/10/2024 09:00 | Paciente: 22222222 | Médico: 87654321 | Especialidad: Pediatría | Estado: Programada
+
+Cita C3 - 25/10/2024 09:40 | Paciente: 22222222 | Médico: 123 | Especialidad: Cardiología | Estado: Programada
+
+============================================================
+FIN DEL ARCHIVO
+============================================================
